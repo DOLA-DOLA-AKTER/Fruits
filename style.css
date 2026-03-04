@@ -13,5 +13,11 @@ body{
     color: red;
     text-align: center;
     margin-left: 150px;
+    
+}
+.container{
+    padding: 10px 20px;
+    border-radius: 20px;
+    backdrop-filter: blur(5px);
 }
 
